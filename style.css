@@ -1,0 +1,43 @@
+form {
+    width: 40%;
+}
+
+#s {
+    width: 100%;
+    background: linear-gradient(to bottom, red, orange);
+    color: white;
+    border-radius: 6px;
+    border: white solid 1px;
+}
+
+#ss {
+    margin-left: 180px;
+    margin-top: 30px;
+}
+
+#sss {
+    background-color: rgb(18, 18, 161);
+    color: white;
+    border-radius: 5px;
+    border: white solid 1px;
+    padding: 6px;
+}
+
+.Facebook {
+    background-color: #3b5a9a;
+    color: white;
+    border-radius: 5px;
+    border: 1px solid white;
+    padding: 5px;
+}
+
+.Twitter {
+    background-color: #56adf2;
+    color: white;
+    border-radius: 5px;
+    border: 1px solid white;
+    padding: 5px;
+}
+span:hover{
+    border-bottom: 3px solid orange;
+}
